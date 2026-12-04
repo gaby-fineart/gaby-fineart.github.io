@@ -8,7 +8,7 @@
   <meta name="author" content="Gabriel Pais">
   <link rel="canonical" href="https://github.io">
   <link href="https://googleapis.com" rel="stylesheet">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Gabriel Pais","alternateName":["gaby.fineart","Gaby Fine Art"],"url":"https://github.io","image":"https://github.io@gaby.fineart.png","jobTitle":"Artista Visual","knowsAbout":["Artes visuales","Fine Art","Técnicas mixtas","Dibujo clásico","Arte digital","Ilustración"],"address":{"@type":"PostalAddress","addressLocality":"Atlántida","addressRegion":"Canelones","addressCountry":"UY"},"sameAs":["https://instagram.com","https://facebook.com","https://saatchiart.com","https://inprnt.com"]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Gabriel Pais","alternateName":["gaby.fineart","Gaby Fine Art"],"url":"https://github.io","image":"https://github.ioPerfil.jpg","jobTitle":"Artista Visual","knowsAbout":["Artes visuales","Fine Art","Técnicas mixtas","Dibujo clásico","Arte digital","Ilustración"],"address":{"@type":"PostalAddress","addressLocality":"Atlántida","addressRegion":"Canelones","addressCountry":"UY"},"sameAs":["https://instagram.com","https://facebook.com","https://saatchiart.com","https://inprnt.com"]}</script>
   <style>
     :root{--white:#ffffff;--gray:#f3f3f1;--dark:#181818;--menu-gray:#2a2a28;--text:#1c1c1c;--muted:#5c5954;--border:#e4e4e0}
     *{box-sizing:border-box;margin:0;padding:0}
@@ -32,8 +32,11 @@
     .sub-caption{font-size:.82rem;color:var(--muted)}
     h3{font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:1.85rem;margin-bottom:14px}
     .about{padding:50px 0}
-    .about-box{max-width:720px;margin:0 auto}
-    .about-box p{color:var(--muted);margin-bottom:14px}
+    .about-box{max-width:740px;margin:0 auto;display:flex;align-items:center;gap:28px}
+    .profile-pic{width:118px;height:118px;object-fit:cover;border-radius:50%;flex-shrink:0;background:#fff;padding:4px;border:1px solid var(--border);box-shadow:0 6px 18px rgba(0,0,0,.05)}
+    .about-text p{color:var(--muted);margin-bottom:14px}
+    .about-text p:last-child{margin-bottom:0}
+    @media(max-width:600px){.about-box{flex-direction:column;text-align:center}}
     .gallery{padding:50px 0 64px}
     .col-band{background:var(--gray);border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:14px 0;margin:6px 0 28px}
     h2.col-title{font-family:'Playfair Display',Georgia,serif;font-size:1.3rem;font-weight:600;color:var(--text);margin:0}
@@ -50,6 +53,7 @@
     .f-copy{font-size:.8rem;color:#a8a8a4;padding-top:24px;border-top:1px solid rgba(255,255,255,.12);max-width:540px;margin:0 auto}
   </style>
 </head>
+
 
   <body>
   <header class="band-dark">
@@ -81,9 +85,12 @@
   <section id="sobre-mi" class="about band-gray">
     <div class="container">
       <div class="about-box">
-        <h3>Sobre mí</h3>
-        <p>Soy <strong>Gabriel Pais</strong> (<strong>@gaby.fineart</strong>), artista visual con base en Atlántida, Canelones, Uruguay. Con más de dos décadas de recorrido en las artes gráficas, el dibujo clásico y la composición visual, hoy dedico mi obra a la exploración pictórica y el Fine Art.</p>
-        <p>Mis obras originales están disponibles a través de Saatchi Art y mis reproducciones de calidad de museo pueden adquirirse en INPRNT.</p>
+        <img src="Perfil.jpg" alt="Gabriel Pais - Artista Visual (@gaby.fineart)" class="profile-pic">
+        <div class="about-text">
+          <h3>Sobre mí</h3>
+          <p>Soy <strong>Gabriel Pais</strong> (<strong>@gaby.fineart</strong>), artista visual con base en Atlántida, Canelones, Uruguay. Con más de dos décadas de recorrido en las artes gráficas, el dibujo clásico y la composición visual, hoy dedico mi obra a la exploración pictórica y el Fine Art.</p>
+          <p>Mis obras originales están disponibles a través de Saatchi Art y mis reproducciones de calidad de museo pueden adquirirse en INPRNT.</p>
+        </div>
       </div>
     </div>
   </section>
