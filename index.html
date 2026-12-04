@@ -3,14 +3,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Gabriel Pais (@gaby.fineart) | Artista Visual & Fine Art – Uruguay</title>
-  <meta name="description" content="Portafolio oficial de Gabriel Pais (@gaby.fineart), artista visual en Uruguay. Obras originales en Saatchi Art y láminas Fine Art en INPRNT.">
+  <title>Gabriel Pais (@gaby.fineart) | Artista — Atlántida, Canelones, Uruguay</title>
+  <meta name="description" content="Gabriel Pais (@gaby.fineart) — Artista. Arte visual físico y digital. Técnicas mixtas tradicionales. Formato fineart. Atlántida / Canelones / Uruguay.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://github.io">
   
+  <!-- Tipografías: Playfair Display (estilo diario/editorial) + Inter -->
   <link rel="preconnect" href="https://googleapis.com">
   <link rel="preconnect" href="https://gstatic.com" crossorigin>
-  <link href="https://googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link href="https://googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 
   <!-- Datos Estructurados SEO (Entidad Artista) -->
   <script type="application/ld+json">
@@ -20,9 +21,12 @@
     "name": "Gabriel Pais",
     "alternateName": "gaby.fineart",
     "url": "https://github.io",
-    "jobTitle": "Artista Visual",
+    "jobTitle": "Artista",
+    "description": "Arte visual físico y digital. Técnicas mixtas tradicionales. Formato fineart.",
     "address": {
       "@type": "PostalAddress",
+      "addressLocality": "Atlántida",
+      "addressRegion": "Canelones",
       "addressCountry": "UY"
     },
     "sameAs": [
@@ -38,7 +42,7 @@
     :root {
       --bg: #f8f7f4;
       --text: #1c1c1c;
-      --muted: #66635e;
+      --muted: #5c5954;
       --border: #e5e2dc;
       --accent: #1c1c1c;
     }
@@ -63,28 +67,58 @@
       padding: 0 24px;
     }
 
+    /* Encabezado estilo diario/editorial */
     header {
-      padding: 36px 0 24px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
+      padding: 44px 0 24px;
+      text-align: center;
       border-bottom: 1px solid var(--border);
     }
 
-    .brand {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 1.75rem;
-      font-weight: 600;
-      letter-spacing: 0.02em;
-      text-decoration: none;
+    h1.newspaper-title {
+      font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+      font-size: 2.75rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      line-height: 1.1;
       color: var(--text);
+      margin-bottom: 4px;
+    }
+
+    h2.artist-subtitle {
+      font-family: 'Inter', sans-serif;
+      font-size: 1.05rem;
+      font-weight: 400;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+
+    .brand-tagline {
+      margin: 0 auto 14px;
+      font-size: 0.94rem;
+      color: var(--text);
+      line-height: 1.7;
+      max-width: 480px;
+    }
+
+    .location-line {
+      font-size: 0.85rem;
+      color: var(--muted);
+      letter-spacing: 0.04em;
+      margin-bottom: 24px;
+    }
+
+    nav {
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
     }
 
     nav a {
       text-decoration: none;
       color: var(--muted);
       font-size: 0.9rem;
-      margin-left: 20px;
+      margin: 0 14px;
       transition: color 0.2s;
     }
 
@@ -92,8 +126,9 @@
       color: var(--text);
     }
 
+    /* Obra principal */
     .hero {
-      padding: 48px 0 32px;
+      padding: 44px 0 28px;
       text-align: center;
     }
 
@@ -110,6 +145,7 @@
       display: block;
       max-width: 100%;
       max-height: 520px;
+      width: auto;
       height: auto;
       margin: 0 auto;
     }
@@ -121,21 +157,44 @@
       letter-spacing: 0.03em;
     }
 
-    h1, h2 {
-      font-family: 'Cormorant Garamond', serif;
-      font-weight: 400;
-      font-size: 2rem;
-      margin-bottom: 12px;
+    /* Títulos de sección */
+    h3.section-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-weight: 600;
+      font-size: 1.85rem;
+      margin-bottom: 14px;
+      color: var(--text);
     }
 
+    /* Sobre mí */
+    .about {
+      margin: 28px auto 48px;
+      padding: 36px 0;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      max-width: 720px;
+    }
+
+    .about p {
+      color: var(--muted);
+      font-size: 1rem;
+      margin-bottom: 16px;
+    }
+
+    .about p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Galería */
     .section-header {
-      margin: 48px 0 24px;
+      margin: 32px 0 24px;
     }
 
     .gallery-grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
       gap: 24px;
+      align-items: start;
     }
 
     .art-card {
@@ -151,10 +210,8 @@
 
     .art-card img {
       width: 100%;
-      aspect-ratio: 4 / 5;
-      object-fit: cover;
+      height: auto;
       display: block;
-      background-color: #efede8;
     }
 
     .art-info {
@@ -165,23 +222,12 @@
       justify-content: space-between;
     }
 
-    .about {
-      margin: 64px 0;
-      padding: 40px 0;
-      border-top: 1px solid var(--border);
-      border-bottom: 1px solid var(--border);
-      max-width: 720px;
-    }
-
-    .about p {
-      color: var(--muted);
-      font-size: 1rem;
-      margin-bottom: 16px;
-    }
-
+    /* Contacto y Tiendas */
     .cta-group {
       text-align: center;
-      margin: 48px 0 64px;
+      margin: 64px 0 64px;
+      padding-top: 48px;
+      border-top: 1px solid var(--border);
     }
 
     .btn-primary {
@@ -232,15 +278,14 @@
     }
 
     @media (max-width: 600px) {
-      header {
-        flex-direction: column;
-        gap: 12px;
+      h1.newspaper-title {
+        font-size: 2.25rem;
       }
       nav a {
-        margin: 0 10px;
+        margin: 0 8px;
       }
-      h1, h2 {
-        font-size: 1.75rem;
+      h3.section-title {
+        font-size: 1.6rem;
       }
     }
   </style>
@@ -249,10 +294,20 @@
 
   <div class="container">
     <header>
-      <a href="#" class="brand">Gabriel Pais</a>
+      <h1 class="newspaper-title">Gabriel Pais</h1>
+      <h2 class="artist-subtitle">Artista</h2>
+
+      <div class="brand-tagline">
+        🇺🇾 Arte visual físico y digital<br>
+        ✏️ Técnicas mixtas tradicionales<br>
+        🎨 Formato fineart
+      </div>
+
+      <p class="location-line">Atlántida / Canelones / Uruguay</p>
+
       <nav>
-        <a href="#obras">Obras</a>
         <a href="#sobre-mi">Sobre mí</a>
+        <a href="#obras">Obras</a>
         <a href="#contacto">Tiendas & Contacto</a>
       </nav>
     </header>
@@ -265,10 +320,17 @@
       <p class="caption">Gabriel Pais — Artista Visual | Fine Art (@gaby.fineart)</p>
     </section>
 
+    <!-- Biografía -->
+    <section id="sobre-mi" class="about">
+      <h3 class="section-title">Sobre mí</h3>
+      <p>Soy <strong>Gabriel Pais</strong> (<strong>@gaby.fineart</strong>), artista visual con base en Atlántida, Canelones, Uruguay. Con más de dos décadas de recorrido en las artes gráficas, el dibujo clásico y la composición visual, hoy dedico mi obra a la exploración pictórica y el Fine Art.</p>
+      <p>Mis obras originales están disponibles a través de Saatchi Art y mis reproducciones de calidad de museo pueden adquirirse en INPRNT.</p>
+    </section>
+
     <!-- Galería de 10 obras -->
     <section id="obras">
       <div class="section-header">
-        <h1>Obras Seleccionadas</h1>
+        <h3 class="section-title">Obras Seleccionadas</h3>
       </div>
 
       <div class="gallery-grid">
@@ -326,54 +388,3 @@
             <span>Obra VII</span>
             <span>Fine Art</span>
           </div>
-        </article>
-
-        <article class="art-card">
-          <img src="obra-8.jpg" alt="Obra VIII - Gabriel Pais (@gaby.fineart)">
-          <div class="art-info">
-            <span>Obra VIII</span>
-            <span>Fine Art</span>
-          </div>
-        </article>
-
-        <article class="art-card">
-          <img src="obra-9.jpg" alt="Obra IX - Gabriel Pais (@gaby.fineart)">
-          <div class="art-info">
-            <span>Obra IX</span>
-            <span>Fine Art</span>
-          </div>
-        </article>
-
-        <article class="art-card">
-          <img src="obra-10.jpg" alt="Obra X - Gabriel Pais (@gaby.fineart)">
-          <div class="art-info">
-            <span>Obra X</span>
-            <span>Fine Art</span>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- Biografía -->
-    <section id="sobre-mi" class="about">
-      <h2>Sobre mí</h2>
-      <p>Soy <strong>Gabriel Pais</strong> (<strong>@gaby.fineart</strong>), artista visual con base en Uruguay. Con más de dos décadas de recorrido en las artes gráficas, el dibujo clásico y la composición visual, hoy dedico mi obra a la exploración pictórica y el Fine Art.</p>
-      <p>Mis obras originales están disponibles a través de Saatchi Art y mis reproducciones de calidad de museo pueden adquirirse en INPRNT.</p>
-    </section>
-
-    <!-- Contacto y Tiendas -->
-    <section id="contacto" class="cta-group">
-      <a href="https://instagram.com" target="_blank" rel="noopener" class="btn-primary">
-        Contactar vía Instagram @gaby.fineart
-      </a>
-
-      <div class="shop-links">
-        <a href="https://saatchiart.com" target="_blank" rel="noopener" class="btn-outline">
-          Saatchi Art (Originales)
-        </a>
-        <a href="https://inprnt.com" target="_blank" rel="noopener" class="btn-outline">
-          INPRNT (Prints)
-        </a>
-        <a href="https://facebook.com" target="_blank" rel="noopener" class="btn-outline">
-          Facebook
-        </a>
