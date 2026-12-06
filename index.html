@@ -13,7 +13,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 
   <script type="application/ld+json">
     {
@@ -32,8 +32,8 @@
         "addressCountry": "UY"
       },
       "sameAs": [
-        "https://instagram.com",
-        "https://facebook.com",
+        "https://www.instagram.com/TU_USUARIO_IG",
+        "https://www.facebook.com/TU_USUARIO_FB",
         "https://www.saatchiart.com/gabyfineart",
         "https://www.inprnt.com/gallery/gaby.fineart"
       ]
@@ -237,64 +237,111 @@
       }
     }
 
-    .gallery {
-      padding: 50px 0 64px;
+    /* Sección de Tiendas Oficiales */
+    .stores {
+      padding: 56px 0 68px;
     }
 
-    .col-band {
-      background: var(--gray);
-      border-top: 1px solid var(--border);
-      border-bottom: 1px solid var(--border);
-      padding: 14px 0;
-      margin: 6px 0 28px;
+    .stores-header {
+      max-width: 680px;
+      margin: 0 auto 36px;
+      text-align: center;
     }
 
-    .col-band--spaced {
-      margin-top: 48px;
-    }
-
-    h2.col-title {
-      font-family: 'Playfair Display', Georgia, serif;
-      font-size: 1.3rem;
-      font-weight: 600;
-      color: var(--text);
-      margin: 0;
-    }
-
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-      gap: 24px;
-      align-items: start;
-    }
-
-    .card {
-      background: var(--gray);
-      padding: 12px;
-      border: 1px solid var(--border);
-    }
-
-    .card img {
-      width: 100%;
-      height: auto;
-      display: block;
-      background: #fff;
-    }
-
-    .info {
-      padding-top: 10px;
-      font-size: 0.86rem;
-      color: var(--text);
-      font-weight: 500;
-      line-height: 1.35;
-    }
-
-    .info span {
-      display: block;
-      font-size: 0.78rem;
+    .stores-header p {
       color: var(--muted);
-      font-weight: 400;
-      margin-top: 2px;
+      font-size: 0.96rem;
+    }
+
+    .store-list {
+      max-width: 760px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+
+    .store-card {
+      background: var(--gray);
+      border: 1px solid var(--border);
+      padding: 36px 32px;
+      text-align: center;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.03);
+    }
+
+    .store-brand {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+
+    .store-logo-mark {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.75rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--dark);
+    }
+
+    .store-badge {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      border: 1px solid var(--border);
+      background: var(--white);
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+
+    .store-card p {
+      color: var(--muted);
+      font-size: 0.96rem;
+      max-width: 580px;
+      margin: 0 auto 24px;
+      line-height: 1.65;
+    }
+
+    .btn-store {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: var(--dark);
+      color: #ffffff;
+      text-decoration: none;
+      padding: 16px 38px;
+      border-radius: 999px;
+      font-size: 1.02rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      transition: background 0.2s ease, transform 0.15s ease;
+    }
+
+    .btn-store:hover {
+      background: #333330;
+      transform: translateY(-1px);
+    }
+
+    @media (max-width: 600px) {
+      .store-card {
+        padding: 28px 20px;
+      }
+
+      .store-logo-mark {
+        font-size: 1.45rem;
+      }
+
+      .btn-store {
+        width: 100%;
+        padding: 15px 24px;
+      }
     }
 
     footer.band-dark {
@@ -374,8 +421,8 @@
   <nav class="nav-bar">
     <div class="container">
       <a href="#sobre-mi">Sobre mí</a>
-      <a href="#obras">Obras</a>
-      <a href="#contacto">Tiendas & Contacto</a>
+      <a href="#obras">Galerías y Tiendas</a>
+      <a href="#contacto">Contacto</a>
     </div>
   </nav>
 
@@ -400,40 +447,39 @@
     </div>
   </section>
 
-  <section id="obras" class="gallery">
+  <section id="obras" class="stores">
     <div class="container">
-      <h3>Obras Seleccionadas</h3>
-    </div>
-
-    <div class="col-band">
-      <div class="container">
-        <h2 class="col-title">Colección: Cuaderno de archivos 1994</h2>
+      <div class="stores-header">
+        <h3>Catálogo Oficial y Tiendas</h3>
+        <p>Explorá mi catálogo completo actualizado y adquirí obras originales, ediciones limitadas o láminas Fine Art con envío internacional a través de mis perfiles verificados.</p>
       </div>
-    </div>
 
-    <div class="container">
-      <div class="grid">
-        <article class="card"><img src="obra-1.jpg" alt="Obra arquitectónica monumental (Palacio Legislativo) - Gabriel Pais"><div class="info">Obra arquitectónica monumental<span>Palacio Legislativo · Fine Art</span></div></article>
-        <article class="card"><img src="obra-2.jpg" alt="Estudio de resonancia geométrica (Roseta) - Gabriel Pais"><div class="info">Estudio de resonancia geométrica<span>Roseta · Fine Art</span></div></article>
-        <article class="card"><img src="obra-3.jpg" alt="Estudio en alzado botánico - Gabriel Pais"><div class="info">Estudio en alzado botánico<span>Fine Art</span></div></article>
-        <article class="card"><img src="obra-4.jpg" alt="Plano cenital paisajístico - Gabriel Pais"><div class="info">Plano cenital paisajístico<span>Fine Art</span></div></article>
-        <article class="card"><img src="obra-5.jpg" alt="Estudio del gancho industrial - Gabriel Pais"><div class="info">Estudio del gancho industrial<span>Fine Art</span></div></article>
-      </div>
-    </div>
+      <div class="store-list">
+        <!-- Bloque 1: Saatchi Art -->
+        <article class="store-card">
+          <div class="store-brand">
+            <span class="store-logo-mark">SAATCHI ART</span>
+          </div>
+          <div><span class="store-badge">Ediciones Limitadas · Obras de Colección</span></div>
+          <p>En mi galería oficial de <strong>Saatchi Art</strong> encontrás mis obras de mayor formato y exclusividad, incluyendo las series de edición limitada de 10 copias (<em>Cuaderno de archivos</em>) y piezas Fine Art preparadas para coleccionistas y espacios contemporáneos, con certificación y envío global.</p>
+          <a href="https://www.saatchiart.com/gabyfineart" target="_blank" rel="noopener" class="btn-store">
+            Entra acá
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+        </article>
 
-    <div class="col-band col-band--spaced">
-      <div class="container">
-        <h2 class="col-title">Colecciones en proceso</h2>
-      </div>
-    </div>
-
-    <div class="container">
-      <div class="grid">
-        <article class="card"><img src="obra-6.jpg" alt="La mirada - Gabriel Pais"><div class="info">La mirada<span>Fine Art</span></div></article>
-        <article class="card"><img src="obra-7.jpg" alt="Gato en Las Toscas - Gabriel Pais"><div class="info">Gato en Las Toscas<span>Fine Art</span></div></article>
-        <article class="card"><img src="obra-8.jpg" alt="Barco pesquero en la noche (Punta del Diablo) - Gabriel Pais"><div class="info">Barco pesquero en la noche<span>Punta del Diablo · Fine Art</span></div></article>
-        <article class="card"><img src="obra-9.jpg" alt="La casa del alemán (Barra de Valizas) - Gabriel Pais"><div class="info">La casa del alemán<span>Barra de Valizas · Fine Art</span></div></article>
-        <article class="card"><img src="obra-10.jpg" alt="El colibrí - Gabriel Pais"><div class="info">El colibrí<span>Fine Art</span></div></article>
+        <!-- Bloque 2: INPRNT -->
+        <article class="store-card">
+          <div class="store-brand">
+            <span class="store-logo-mark">INPRNT</span>
+          </div>
+          <div><span class="store-badge">Láminas Fine Art · Calidad de Museo</span></div>
+          <p>En mi tienda de <strong>INPRNT</strong> encontrás reproducciones y láminas <em>giclée</em> de calidad de archivo impresas sobre papeles artísticos de algodón, ideales para enmarcar y disfrutar de mis ilustraciones y obras digitales en distintos tamaños.</p>
+          <a href="https://www.inprnt.com/gallery/gaby.fineart" target="_blank" rel="noopener" class="btn-store">
+            Entra a INPRNT
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+        </article>
       </div>
     </div>
   </section>
@@ -441,11 +487,11 @@
   <footer id="contacto" class="band-dark">
     <div class="container">
       <div class="links links--compact">
-        <a href="https://instagram.com" target="_blank" rel="noopener" class="btn">
+        <a href="https://www.instagram.com/TU_USUARIO_IG" target="_blank" rel="noopener" class="btn">
           <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
           Instagram
         </a>
-        <a href="https://facebook.com" target="_blank" rel="noopener" class="btn">
+        <a href="https://www.facebook.com/TU_USUARIO_FB" target="_blank" rel="noopener" class="btn">
           <svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
           Facebook
         </a>
