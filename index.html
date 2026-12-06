@@ -244,7 +244,7 @@
 
     .stores-header {
       max-width: 680px;
-      margin: 0 auto 36px;
+      margin: 0 auto 44px;
       text-align: center;
     }
 
@@ -258,32 +258,35 @@
       margin: 0 auto;
       display: flex;
       flex-direction: column;
-      gap: 28px;
+      gap: 64px;
     }
 
     .store-card {
       background: var(--gray);
       border: 1px solid var(--border);
-      padding: 36px 32px;
+      padding: 0 32px 36px;
       text-align: center;
       box-shadow: 0 10px 26px rgba(0, 0, 0, 0.03);
     }
 
-    .store-brand {
-      display: inline-flex;
+    .store-logo-box {
+      width: 96px;
+      height: 96px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      padding: 6px;
+      margin: -48px auto 16px;
+      display: flex;
       align-items: center;
       justify-content: center;
-      gap: 10px;
-      margin-bottom: 8px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
     }
 
-    .store-logo-mark {
-      font-family: 'Playfair Display', Georgia, serif;
-      font-size: 1.75rem;
-      font-weight: 700;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--dark);
+    .store-logo-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
     }
 
     .store-badge {
@@ -295,7 +298,7 @@
       color: var(--muted);
       border: 1px solid var(--border);
       background: var(--white);
-      padding: 3px 10px;
+      padding: 3px 12px;
       border-radius: 999px;
       margin-bottom: 16px;
     }
@@ -331,11 +334,7 @@
 
     @media (max-width: 600px) {
       .store-card {
-        padding: 28px 20px;
-      }
-
-      .store-logo-mark {
-        font-size: 1.45rem;
+        padding: 0 20px 28px;
       }
 
       .btn-store {
@@ -451,17 +450,17 @@
     <div class="container">
       <div class="stores-header">
         <h3>Catálogo Oficial y Tiendas</h3>
-        <p>Explorá mi catálogo completo actualizado y adquirí obras originales, ediciones limitadas o láminas Fine Art con envío internacional a través de mis perfiles verificados.</p>
+        <p>Explorá mi catálogo completo actualizado y adquirí impresiones y ediciones a través de mis perfiles oficiales con envío internacional.</p>
       </div>
 
       <div class="store-list">
         <!-- Bloque 1: Saatchi Art -->
         <article class="store-card">
-          <div class="store-brand">
-            <span class="store-logo-mark">SAATCHI ART</span>
+          <div class="store-logo-box">
+            <img src="Saatchiart-logo.png" alt="Logo oficial de Saatchi Art">
           </div>
-          <div><span class="store-badge">Ediciones Limitadas · Obras de Colección</span></div>
-          <p>En mi galería oficial de <strong>Saatchi Art</strong> encontrás mis obras de mayor formato y exclusividad, incluyendo las series de edición limitada de 10 copias (<em>Cuaderno de archivos</em>) y piezas Fine Art preparadas para coleccionistas y espacios contemporáneos, con certificación y envío global.</p>
+          <div><span class="store-badge">Galería Curada · Ediciones Limitadas y Prints</span></div>
+          <p><strong>Saatchi Art</strong> es una de las galerías de arte online más reconocidas del mundo, con curaduría internacional y envíos a distintos países. En mi perfil encontrás impresiones (<em>prints</em>) en variedad de tamaños, calidades de papel y opciones de enmarcado, con el plus de ediciones limitadas más exclusivas —como las de 10 copias de <em>Cuaderno de archivos</em>— para colección y espacios curados.</p>
           <a href="https://www.saatchiart.com/gabyfineart" target="_blank" rel="noopener" class="btn-store">
             Entra acá
             <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
@@ -470,11 +469,11 @@
 
         <!-- Bloque 2: INPRNT -->
         <article class="store-card">
-          <div class="store-brand">
-            <span class="store-logo-mark">INPRNT</span>
+          <div class="store-logo-box">
+            <img src="Inprnt-logo.png" alt="Logo oficial de INPRNT">
           </div>
-          <div><span class="store-badge">Láminas Fine Art · Calidad de Museo</span></div>
-          <p>En mi tienda de <strong>INPRNT</strong> encontrás reproducciones y láminas <em>giclée</em> de calidad de archivo impresas sobre papeles artísticos de algodón, ideales para enmarcar y disfrutar de mis ilustraciones y obras digitales en distintos tamaños.</p>
+          <div><span class="store-badge">Impresiones Fine Art · Variedad de Formatos</span></div>
+          <p><strong>INPRNT</strong> es una tienda especializada en impresiones artísticas (<em>prints</em>) en distintos tamaños, precios y calidades de papel. En mi galería encontrás una vía directa y práctica para elegir formato y papel según tu espacio y presupuesto, con envío internacional.</p>
           <a href="https://www.inprnt.com/gallery/gaby.fineart" target="_blank" rel="noopener" class="btn-store">
             Entra a INPRNT
             <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
