@@ -6,61 +6,361 @@
   <title>Gabriel Pais (@gaby.fineart) | Artista Visual y Fine Art en Uruguay</title>
   <meta name="description" content="Portafolio oficial de Gabriel Pais (@gaby.fineart), artista visual en Atlántida, Canelones, Uruguay. Obras originales y láminas de calidad de museo en Fine Art, ilustración y fotografía disponibles en Saatchi Art e INPRNT [No IA].">
   <meta name="author" content="Gabriel Pais">
-  <link rel="canonical" href="https://github.io">
-  
-    <link rel="icon" type="image/png" href="@gaby.fineart.png">
+  <link rel="canonical" href="https://gaby-fineart.github.io/">
+
+  <link rel="icon" type="image/png" href="@gaby.fineart.png">
   <link rel="apple-touch-icon" href="@gaby.fineart.png">
 
-  
-  <link href="https://googleapis.com" rel="stylesheet">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Gabriel Pais","alternateName":["gaby.fineart","Gaby Fine Art"],"url":"https://github.io","image":"https://github.ioPerfil.jpg","jobTitle":"Artista Visual","knowsAbout":["Artes visuales","Fine Art","Técnicas mixtas","Dibujo clásico","Arte digital","Ilustración","Fotografía"],"address":{"@type":"PostalAddress","addressLocality":"Atlántida","addressRegion":"Canelones","addressCountry":"UY"},"sameAs":["https://instagram.com","https://facebook.com","https://saatchiart.com","https://inprnt.com"]}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Gabriel Pais",
+      "alternateName": ["gaby.fineart", "Gaby Fine Art"],
+      "url": "https://gaby-fineart.github.io/",
+      "image": "https://gaby-fineart.github.io/Perfil.jpg",
+      "jobTitle": "Artista Visual",
+      "knowsAbout": ["Artes visuales", "Fine Art", "Técnicas mixtas", "Dibujo clásico", "Arte digital", "Ilustración", "Fotografía"],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Atlántida",
+        "addressRegion": "Canelones",
+        "addressCountry": "UY"
+      },
+      "sameAs": [
+        "https://instagram.com",
+        "https://facebook.com",
+        "https://www.saatchiart.com/gabyfineart",
+        "https://www.inprnt.com/gallery/gaby.fineart"
+      ]
+    }
+  </script>
+
   <style>
-    :root{--white:#ffffff;--gray:#f3f3f1;--dark:#181818;--menu-gray:#2a2a28;--text:#1c1c1c;--muted:#5c5954;--border:#e4e4e0}
-    *{box-sizing:border-box;margin:0;padding:0}
-    html{scroll-behavior:smooth}
-    body{background:var(--white);color:var(--text);font-family:'Inter',sans-serif;line-height:1.6}
-    .container{max-width:1020px;margin:0 auto;padding:0 24px}
-    .band-gray{background:var(--gray);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
-    header.band-dark{background:var(--dark);color:#f5f5f3;padding:48px 0 36px;text-align:center}
-    .logo{width:118px;height:118px;object-fit:contain;border-radius:50%;margin:0 auto 16px;display:block;background:#fff;padding:5px}
-    h1{font-family:'Playfair Display',Georgia,serif;font-size:2.8rem;font-weight:700;line-height:1.1;margin-bottom:4px;color:#ffffff}
-    .subtitle{font-size:1rem;font-weight:400;letter-spacing:.14em;text-transform:uppercase;color:#b8b8b4;margin-bottom:18px}
-    .tagline{margin:0 auto 12px;font-size:.94rem;line-height:1.7;max-width:480px;color:#e8e8e4}
-    .badge{display:inline-block;margin-top:6px;font-size:.78rem;font-weight:500;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.08);color:#ffffff;padding:2px 10px;border-radius:4px}
-    .loc{font-size:.85rem;color:#a8a8a4}
-    .nav-bar{background:var(--menu-gray);padding:14px 0;text-align:center;border-top:1px solid rgba(255,255,255,.08)}
-    .nav-bar a{text-decoration:none;color:#e8e8e4;font-size:.9rem;margin:0 14px}
-    .hero{padding:52px 0 42px;text-align:center}
-    .hero-frame{background:#fff;padding:16px;border:1px solid var(--border);box-shadow:0 12px 30px rgba(0,0,0,.04);display:inline-block;max-width:100%}
-    .hero-frame img{display:block;max-width:100%;max-height:520px;width:auto;height:auto;margin:0 auto}
-    .caption{margin-top:14px;font-size:.9rem;color:var(--text);font-weight:500}
-    .sub-caption{font-size:.82rem;color:var(--muted)}
-    h3{font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:1.85rem;margin-bottom:14px}
-    .about{padding:50px 0}
-    .about-box{max-width:740px;margin:0 auto;display:flex;align-items:center;gap:28px}
-    .profile-pic{width:118px;height:118px;object-fit:cover;border-radius:50%;flex-shrink:0;background:#fff;padding:4px;border:1px solid var(--border);box-shadow:0 6px 18px rgba(0,0,0,.05)}
-    .about-text p{color:var(--muted);margin-bottom:14px}
-    .about-text p:last-child{margin-bottom:0}
-    @media(max-width:600px){.about-box{flex-direction:column;text-align:center}}
-    .gallery{padding:50px 0 64px}
-    .col-band{background:var(--gray);border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:14px 0;margin:6px 0 28px}
-    h2.col-title{font-family:'Playfair Display',Georgia,serif;font-size:1.3rem;font-weight:600;color:var(--text);margin:0}
-    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:24px;align-items:start}
-    .card{background:var(--gray);padding:12px;border:1px solid var(--border)}
-    .card img{width:100%;height:auto;display:block;background:#fff}
-    .info{padding-top:10px;font-size:.86rem;color:var(--text);font-weight:500;line-height:1.35}
-    .info span{display:block;font-size:.78rem;color:var(--muted);font-weight:400;margin-top:2px}
-    footer.band-dark{background:var(--dark);color:#f5f5f3;padding:52px 0 44px;text-align:center}
-    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:#ffffff;color:var(--dark);text-decoration:none;padding:14px 30px;border-radius:999px;font-size:.95rem;font-weight:500}
-    .links{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-bottom:32px}
-    .btn-out{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:transparent;border:1px solid rgba(255,255,255,.35);color:#f5f5f3;text-decoration:none;padding:10px 20px;border-radius:999px;font-size:.88rem}
-    .ico{width:17px;height:17px;flex-shrink:0}
-    .f-copy{font-size:.8rem;color:#a8a8a4;padding-top:24px;border-top:1px solid rgba(255,255,255,.12);max-width:540px;margin:0 auto}
+    :root {
+      --white: #ffffff;
+      --gray: #f3f3f1;
+      --dark: #181818;
+      --menu-gray: #2a2a28;
+      --text: #1c1c1c;
+      --muted: #5c5954;
+      --border: #e4e4e0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--white);
+      color: var(--text);
+      font-family: 'Inter', sans-serif;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1020px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .band-gray {
+      background: var(--gray);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    header.band-dark {
+      background: var(--dark);
+      color: #f5f5f3;
+      padding: 48px 0 36px;
+      text-align: center;
+    }
+
+    .logo {
+      width: 118px;
+      height: 118px;
+      object-fit: contain;
+      border-radius: 50%;
+      margin: 0 auto 16px;
+      display: block;
+      background: #fff;
+      padding: 5px;
+    }
+
+    h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 2.8rem;
+      font-weight: 700;
+      line-height: 1.1;
+      margin-bottom: 4px;
+      color: #ffffff;
+    }
+
+    .subtitle {
+      font-size: 1rem;
+      font-weight: 400;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #b8b8b4;
+      margin-bottom: 18px;
+    }
+
+    .tagline {
+      margin: 0 auto 12px;
+      font-size: 0.94rem;
+      line-height: 1.7;
+      max-width: 480px;
+      color: #e8e8e4;
+    }
+
+    .badge {
+      display: inline-block;
+      margin-top: 6px;
+      font-size: 0.78rem;
+      font-weight: 500;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      background: rgba(255, 255, 255, 0.08);
+      color: #ffffff;
+      padding: 2px 10px;
+      border-radius: 4px;
+    }
+
+    .loc {
+      font-size: 0.85rem;
+      color: #a8a8a4;
+    }
+
+    .nav-bar {
+      background: var(--menu-gray);
+      padding: 14px 0;
+      text-align: center;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .nav-bar a {
+      text-decoration: none;
+      color: #e8e8e4;
+      font-size: 0.9rem;
+      margin: 0 14px;
+    }
+
+    .hero {
+      padding: 52px 0 42px;
+      text-align: center;
+    }
+
+    .hero-frame {
+      background: #fff;
+      padding: 16px;
+      border: 1px solid var(--border);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.04);
+      display: inline-block;
+      max-width: 100%;
+    }
+
+    .hero-frame img {
+      display: block;
+      max-width: 100%;
+      max-height: 520px;
+      width: auto;
+      height: auto;
+      margin: 0 auto;
+    }
+
+    .caption {
+      margin-top: 14px;
+      font-size: 0.9rem;
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    .sub-caption {
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    h3 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-weight: 600;
+      font-size: 1.85rem;
+      margin-bottom: 14px;
+    }
+
+    .about {
+      padding: 50px 0;
+    }
+
+    .about-box {
+      max-width: 740px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .profile-pic {
+      width: 118px;
+      height: 118px;
+      object-fit: cover;
+      border-radius: 50%;
+      flex-shrink: 0;
+      background: #fff;
+      padding: 4px;
+      border: 1px solid var(--border);
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
+    }
+
+    .about-text p {
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+
+    .about-text p:last-child {
+      margin-bottom: 0;
+    }
+
+    @media (max-width: 600px) {
+      .about-box {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+
+    .gallery {
+      padding: 50px 0 64px;
+    }
+
+    .col-band {
+      background: var(--gray);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 0;
+      margin: 6px 0 28px;
+    }
+
+    .col-band--spaced {
+      margin-top: 48px;
+    }
+
+    h2.col-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.3rem;
+      font-weight: 600;
+      color: var(--text);
+      margin: 0;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 24px;
+      align-items: start;
+    }
+
+    .card {
+      background: var(--gray);
+      padding: 12px;
+      border: 1px solid var(--border);
+    }
+
+    .card img {
+      width: 100%;
+      height: auto;
+      display: block;
+      background: #fff;
+    }
+
+    .info {
+      padding-top: 10px;
+      font-size: 0.86rem;
+      color: var(--text);
+      font-weight: 500;
+      line-height: 1.35;
+    }
+
+    .info span {
+      display: block;
+      font-size: 0.78rem;
+      color: var(--muted);
+      font-weight: 400;
+      margin-top: 2px;
+    }
+
+    footer.band-dark {
+      background: var(--dark);
+      color: #f5f5f3;
+      padding: 52px 0 44px;
+      text-align: center;
+    }
+
+    .links {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 32px;
+    }
+
+    .links--compact {
+      margin-bottom: 14px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      background: #ffffff;
+      color: var(--dark);
+      text-decoration: none;
+      padding: 14px 30px;
+      border-radius: 999px;
+      font-size: 0.95rem;
+      font-weight: 500;
+    }
+
+    .btn-out {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: transparent;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      color: #f5f5f3;
+      text-decoration: none;
+      padding: 10px 20px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+    }
+
+    .ico {
+      width: 17px;
+      height: 17px;
+      flex-shrink: 0;
+    }
+
+    .f-copy {
+      font-size: 0.8rem;
+      color: #a8a8a4;
+      padding-top: 24px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      max-width: 540px;
+      margin: 0 auto;
+    }
   </style>
 </head>
-
-
-  <body>
+<body>
   <header class="band-dark">
     <div class="container">
       <img src="@gaby.fineart.png" alt="Logo Gaby FineArt" class="logo">
@@ -84,8 +384,6 @@
       <div class="hero-frame"><img src="obra-principal.jpg" alt="Mariposa Azul Eléctrico (Arte Pop) - Gabriel Pais"></div>
       <p class="caption">Mariposa Azul Eléctrico</p>
       <p class="sub-caption">Arte Pop · Fine Art (@gaby.fineart)</p>
-
-
     </div>
   </section>
 
@@ -123,7 +421,7 @@
       </div>
     </div>
 
-    <div class="col-band" style="margin-top:48px">
+    <div class="col-band col-band--spaced">
       <div class="container">
         <h2 class="col-title">Colecciones en proceso</h2>
       </div>
@@ -140,10 +438,9 @@
     </div>
   </section>
 
-
-    <footer id="contacto" class="band-dark">
+  <footer id="contacto" class="band-dark">
     <div class="container">
-      <div class="links" style="margin-bottom:14px">
+      <div class="links links--compact">
         <a href="https://instagram.com" target="_blank" rel="noopener" class="btn">
           <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
           Instagram
@@ -168,6 +465,5 @@
       <p class="f-copy">© 2026 Todos los derechos reservados · Atlántida / Canelones / Uruguay</p>
     </div>
   </footer>
-
 </body>
 </html>
