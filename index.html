@@ -185,35 +185,37 @@
       margin-bottom: 14px;
     }
 
-    /* Zona blanca encima del borde de Sobre mí donde asoma la mitad superior */
+    /* Mitad superior de la mariposa pegada al borde superior de Sobre mí */
     .butterfly-behind-wrap {
       background: var(--white);
-      padding-top: 28px;
+      padding-top: 26px;
       text-align: center;
       position: relative;
       z-index: 1;
+      line-height: 0;
     }
 
     .butterfly-half-box {
       display: inline-block;
+      width: min(520px, 94vw);
+      height: 165px;
+      overflow: hidden;
       background: var(--white);
-      max-width: min(460px, 90vw);
       margin: 0 auto;
       position: relative;
-      /* Empuja la mitad inferior detrás del borde superior de #sobre-mi */
-      margin-bottom: -140px;
+      vertical-align: bottom;
     }
 
     .butterfly-half-box img {
       display: block;
       width: 100%;
-      max-height: 280px;
-      height: auto;
+      height: 330px;
+      object-fit: contain;
+      object-position: center top;
       background: var(--white);
-      clip-path: inset(0 0 50% 0);
     }
 
-    /* Sección Sobre mí: por encima de la mitad inferior de la mariposa */
+    /* Sección Sobre mí: pegada justo debajo de la mitad de la mariposa */
     .about {
       padding: 46px 0 54px;
       position: relative;
@@ -252,11 +254,12 @@
 
     @media (max-width: 600px) {
       .butterfly-half-box {
-        margin-bottom: -110px;
+        width: min(440px, 94vw);
+        height: 135px;
       }
 
       .butterfly-half-box img {
-        max-height: 220px;
+        height: 270px;
       }
 
       .about {
@@ -485,7 +488,7 @@
     </div>
   </nav>
 
-  <!-- Mitad superior de la mariposa asomando detrás del borde de Sobre mí -->
+  <!-- Mitad superior de la mariposa pegada al borde de Sobre mí -->
   <div class="butterfly-behind-wrap">
     <div class="container">
       <div class="butterfly-half-box">
