@@ -185,26 +185,28 @@
       margin-bottom: 14px;
     }
 
-    /* Sección de transición con mariposa como background centrado arriba */
+    /* Caja superior: 100% de ancho, alto = 50% del ancho (2:1), mariposa en top center, margin-bottom: 0 */
     .butterfly-section {
       width: 100%;
+      margin-bottom: 0;
       background: var(--white);
-      padding-top: 20px;
       line-height: 0;
     }
 
     .butterfly-bg-box {
       width: 100%;
-      height: clamp(160px, 24vw, 250px);
+      aspect-ratio: 2 / 1;
+      margin-bottom: 0;
       background-color: var(--white);
       background-image: url('mariposa.png');
-      background-position: center top;
+      background-position: top center;
       background-repeat: no-repeat;
-      background-size: contain;
+      background-size: 100% auto;
     }
 
-    /* Sección Sobre mí: pegada directo al borde inferior de la mariposa */
+    /* Sección Sobre mí: pegada directo a la caja de la mariposa, margin-top: 0 */
     .about {
+      margin-top: 0;
       padding: 46px 0 54px;
       position: relative;
       z-index: 2;
@@ -241,11 +243,8 @@
     }
 
     @media (max-width: 600px) {
-      .butterfly-bg-box {
-        height: clamp(135px, 34vw, 185px);
-      }
-
       .about {
+        margin-top: 0;
         padding: 40px 0 50px;
       }
 
@@ -471,12 +470,12 @@
     </div>
   </nav>
 
-  <!-- Sección con mariposa como background centrado arriba y pegado a Sobre mí -->
+  <!-- Caja de la mariposa: 100% ancho, alto 50% del ancho, top center, margin-bottom: 0 -->
   <section class="butterfly-section" aria-hidden="true">
     <div class="butterfly-bg-box"></div>
   </section>
 
-  <!-- Sobre mí -->
+  <!-- Sobre mí: pegado directo debajo, margin-top: 0 -->
   <section id="sobre-mi" class="about band-gray">
     <div class="container">
       <div class="about-box">
