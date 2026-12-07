@@ -185,36 +185,25 @@
       margin-bottom: 14px;
     }
 
-    /* 50% superior visible de la mariposa pegada al borde de Sobre mí */
-    .butterfly-behind-wrap {
+    /* Sección de transición con mariposa como background centrado arriba */
+    .butterfly-section {
       width: 100%;
       background: var(--white);
-      padding-top: 22px;
-      text-align: center;
-      position: relative;
-      z-index: 1;
+      padding-top: 20px;
       line-height: 0;
-      overflow: hidden;
     }
 
-    .butterfly-half-box {
-      display: block;
+    .butterfly-bg-box {
       width: 100%;
-      background: var(--white);
-      position: relative;
-      overflow: hidden;
+      height: clamp(160px, 24vw, 250px);
+      background-color: var(--white);
+      background-image: url('mariposa.png');
+      background-position: center top;
+      background-repeat: no-repeat;
+      background-size: contain;
     }
 
-    .butterfly-half-box img {
-      display: block;
-      width: 100%;
-      height: auto;
-      background: var(--white);
-      clip-path: inset(0 0 50% 0);
-      margin-bottom: -50%;
-    }
-
-    /* Sección Sobre mí: pegada justo al borde de la mariposa */
+    /* Sección Sobre mí: pegada directo al borde inferior de la mariposa */
     .about {
       padding: 46px 0 54px;
       position: relative;
@@ -252,6 +241,10 @@
     }
 
     @media (max-width: 600px) {
+      .butterfly-bg-box {
+        height: clamp(135px, 34vw, 185px);
+      }
+
       .about {
         padding: 40px 0 50px;
       }
@@ -478,12 +471,10 @@
     </div>
   </nav>
 
-  <!-- 50% superior de la mariposa a ancho completo del body -->
-  <div class="butterfly-behind-wrap">
-    <div class="butterfly-half-box">
-      <img src="mariposa.png" alt="Mariposa Azul Eléctrico - Gabriel Pais">
-    </div>
-  </div>
+  <!-- Sección con mariposa como background centrado arriba y pegado a Sobre mí -->
+  <section class="butterfly-section" aria-hidden="true">
+    <div class="butterfly-bg-box"></div>
+  </section>
 
   <!-- Sobre mí -->
   <section id="sobre-mi" class="about band-gray">
