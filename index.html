@@ -185,7 +185,7 @@
       margin-bottom: 14px;
     }
 
-    /* Mitad superior de la mariposa ocupando el ancho completo del body */
+    /* 50% superior visible de la mariposa en cualquier pantalla, pegada a Sobre mí */
     .butterfly-behind-wrap {
       width: 100%;
       background: var(--white);
@@ -199,21 +199,19 @@
     .butterfly-half-box {
       display: block;
       width: 100%;
-      height: 210px;
-      overflow: hidden;
       background: var(--white);
       position: relative;
     }
 
     .butterfly-half-box img {
       display: block;
-      width: min(640px, 92vw);
+      width: 100%;
       height: auto;
-      margin: 0 auto;
       background: var(--white);
+      clip-path: inset(0 0 50% 0);
     }
 
-    /* Sección Sobre mí: pegada justo debajo de la mitad de la mariposa */
+    /* Sección Sobre mí: pegada justo detrás de la mitad de la mariposa */
     .about {
       padding: 46px 0 54px;
       position: relative;
@@ -251,14 +249,6 @@
     }
 
     @media (max-width: 600px) {
-      .butterfly-half-box {
-        height: 155px;
-      }
-
-      .butterfly-half-box img {
-        width: min(460px, 94vw);
-      }
-
       .about {
         padding: 40px 0 50px;
       }
@@ -485,7 +475,7 @@
     </div>
   </nav>
 
-  <!-- Mitad superior de la mariposa a ancho completo del body -->
+  <!-- 50% superior de la mariposa a ancho completo del body -->
   <div class="butterfly-behind-wrap">
     <div class="butterfly-half-box">
       <img src="mariposa.png" alt="Mariposa Azul Eléctrico - Gabriel Pais">
