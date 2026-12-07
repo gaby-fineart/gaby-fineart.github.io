@@ -185,34 +185,40 @@
       margin-bottom: 14px;
     }
 
-    /* Respiro debajo del menú antes de que asome la mariposa */
-    .pre-about-spacer {
-      height: 155px;
+    /* Zona blanca encima del borde de Sobre mí donde asoma la mitad superior */
+    .butterfly-behind-wrap {
       background: var(--white);
-    }
-
-    /* Sobre mí con mariposa asomando desde el borde superior */
-    .about {
-      padding: 0 0 54px;
-      position: relative;
-    }
-
-    .butterfly-peek {
+      padding-top: 28px;
       text-align: center;
-      margin-top: -155px;
-      margin-bottom: 34px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .butterfly-half-box {
+      display: inline-block;
+      background: var(--white);
+      max-width: min(460px, 90vw);
+      margin: 0 auto;
+      position: relative;
+      /* Empuja la mitad inferior detrás del borde superior de #sobre-mi */
+      margin-bottom: -140px;
+    }
+
+    .butterfly-half-box img {
+      display: block;
+      width: 100%;
+      max-height: 280px;
+      height: auto;
+      background: var(--white);
+      clip-path: inset(0 0 50% 0);
+    }
+
+    /* Sección Sobre mí: por encima de la mitad inferior de la mariposa */
+    .about {
+      padding: 46px 0 54px;
       position: relative;
       z-index: 2;
-    }
-
-    .butterfly-peek img {
-      display: block;
-      max-width: min(440px, 88vw);
-      max-height: 290px;
-      width: auto;
-      height: auto;
-      margin: 0 auto;
-      filter: drop-shadow(0 10px 22px rgba(0, 0, 0, 0.08));
+      background: var(--gray);
     }
 
     .about-box {
@@ -245,17 +251,16 @@
     }
 
     @media (max-width: 600px) {
-      .pre-about-spacer {
-        height: 125px;
+      .butterfly-half-box {
+        margin-bottom: -110px;
       }
 
-      .butterfly-peek {
-        margin-top: -125px;
-        margin-bottom: 28px;
+      .butterfly-half-box img {
+        max-height: 220px;
       }
 
-      .butterfly-peek img {
-        max-height: 230px;
+      .about {
+        padding: 40px 0 50px;
       }
 
       .about-box {
@@ -267,6 +272,9 @@
     /* Sección de Tiendas Oficiales */
     .stores {
       padding: 60px 0 72px;
+      position: relative;
+      z-index: 2;
+      background: var(--white);
     }
 
     .stores-header {
@@ -409,6 +417,8 @@
       color: #f5f5f3;
       padding: 48px 0 42px;
       text-align: center;
+      position: relative;
+      z-index: 2;
     }
 
     .social-links {
@@ -475,18 +485,18 @@
     </div>
   </nav>
 
-  <!-- Espacio previo al borde superior de Sobre mí -->
-  <div class="pre-about-spacer" aria-hidden="true"></div>
+  <!-- Mitad superior de la mariposa asomando detrás del borde de Sobre mí -->
+  <div class="butterfly-behind-wrap">
+    <div class="container">
+      <div class="butterfly-half-box">
+        <img src="mariposa.png" alt="Mariposa Azul Eléctrico - Gabriel Pais">
+      </div>
+    </div>
+  </div>
 
-  <!-- Sobre mí + Mariposa asomando desde arriba -->
+  <!-- Sobre mí -->
   <section id="sobre-mi" class="about band-gray">
     <div class="container">
-
-      <!-- Mariposa asomando desde el borde de Sobre mí -->
-      <div class="butterfly-peek">
-        <img src="mariposa.png" alt="Mariposa Azul Eléctrico (Arte Pop) - Gabriel Pais">
-      </div>
-
       <div class="about-box">
         <img src="foto-perfil.jpg" alt="Gabriel Pais - Artista Visual (@gaby.fineart)" class="profile-pic">
         <div class="about-text">
