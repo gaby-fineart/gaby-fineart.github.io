@@ -185,7 +185,7 @@
       margin-bottom: 14px;
     }
 
-    /* 50% superior visible de la mariposa en cualquier pantalla, pegada a Sobre mí */
+    /* 50% superior visible de la mariposa pegada al borde de Sobre mí */
     .butterfly-behind-wrap {
       width: 100%;
       background: var(--white);
@@ -194,6 +194,7 @@
       position: relative;
       z-index: 1;
       line-height: 0;
+      overflow: hidden;
     }
 
     .butterfly-half-box {
@@ -201,6 +202,7 @@
       width: 100%;
       background: var(--white);
       position: relative;
+      overflow: hidden;
     }
 
     .butterfly-half-box img {
@@ -209,9 +211,10 @@
       height: auto;
       background: var(--white);
       clip-path: inset(0 0 50% 0);
+      margin-bottom: -50%;
     }
 
-    /* Sección Sobre mí: pegada justo detrás de la mitad de la mariposa */
+    /* Sección Sobre mí: pegada justo al borde de la mariposa */
     .about {
       padding: 46px 0 54px;
       position: relative;
