@@ -176,21 +176,6 @@
       gap: 28px;
     }
 
-
-/*prueba about*/
-.about {
-  background: #4d4d4d;
-}
-
-.about h3,
-.about-text p {
-  color: #ffffff;
-}
-
-
-
-
-
     .profile-pic {
       width: 118px;
       height: 118px;
